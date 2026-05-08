@@ -1,7 +1,7 @@
 import React, { useContext } from "react";
 import NoticeBoard from "./NoticeBoard";
 
-function GrandChild() {
+function GrandChild() {                         
   const data = useContext(NoticeBoard); // 👈 reading from board
   const[val,setVal] = data; //HOD msg and setHODmsg
   
